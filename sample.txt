@@ -1,1 +1,1 @@
-this is sample file and santhi
+this is sample file and santhi"this file contains some information related to git"
